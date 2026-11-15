@@ -129,6 +129,7 @@ Definitions, notation, and document structure may continue to evolve as the fram
 - [Euclidean rhythm and timing-design note](./experiments/euclidean_rhythm_note_v0_1.md)
 - [F01 deterministic prediction comparison / F01予測モデル計算実験](./experiments/f01_prediction_study_v0_1.md)
 - [F01 reproducible prediction code / F01計算実験コード](./experiments/f01_prediction_models_v0_1.py)
+- [F01 computed metrics (JSON) / 計算結果JSON](./experiments/f01_prediction_results_v0_1.json)
 
 **JP:** 以下は、第1段階のリズム比較に向けた**実験方法論の候補資料**および数学的補論である。人間を対象とする実験結果や、音楽の心理的効果が実証されたことを意味しない。従来のCore定義を上書きしない。
 
@@ -139,6 +140,7 @@ Definitions, notation, and document structure may continue to evolve as the fram
 - [ユークリッドリズムと時間配置の補論](./experiments/euclidean_rhythm_note_v0_1.md)
 - [F01予測モデル計算実験（反復／未経験パターン）](./experiments/f01_prediction_study_v0_1.md)
 - [F01再現用Pythonコード](./experiments/f01_prediction_models_v0_1.py)
+- [F01計算結果JSON](./experiments/f01_prediction_results_v0_1.json)
 
 **Reproducibility note / 再現性:** `python experiments/f01_stimulus_build_v0_1_1.py --self-test` はPython標準ライブラリのみを使用して、手元でL/M/HのCSVイベント表を生成・検査する候補コマンドである。GitHub上での自動CIテスト、音声レンダリング、聴取予備調査はまだ完了していない。
 
