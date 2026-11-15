@@ -127,6 +127,8 @@ Definitions, notation, and document structure may continue to evolve as the fram
 - [F01 event-table generator and validation checks (Python)](./experiments/f01_stimulus_build_v0_1_1.py)
 - [Measurement and falsifiability audit](./experiments/measurement_audit_v0_1.md)
 - [Euclidean rhythm and timing-design note](./experiments/euclidean_rhythm_note_v0_1.md)
+- [F01 deterministic prediction comparison / F01予測モデル計算実験](./experiments/f01_prediction_study_v0_1.md)
+- [F01 reproducible prediction code / F01計算実験コード](./experiments/f01_prediction_models_v0_1.py)
 
 **JP:** 以下は、第1段階のリズム比較に向けた**実験方法論の候補資料**および数学的補論である。人間を対象とする実験結果や、音楽の心理的効果が実証されたことを意味しない。従来のCore定義を上書きしない。
 
@@ -135,6 +137,10 @@ Definitions, notation, and document structure may continue to evolve as the fram
 - [イベント表生成・検査コード（Python）](./experiments/f01_stimulus_build_v0_1_1.py)
 - [測定・反証可能性監査](./experiments/measurement_audit_v0_1.md)
 - [ユークリッドリズムと時間配置の補論](./experiments/euclidean_rhythm_note_v0_1.md)
+- [F01予測モデル計算実験（反復／未経験パターン）](./experiments/f01_prediction_study_v0_1.md)
+- [F01再現用Pythonコード](./experiments/f01_prediction_models_v0_1.py)
 
 **Reproducibility note / 再現性:** `python experiments/f01_stimulus_build_v0_1_1.py --self-test` はPython標準ライブラリのみを使用して、手元でL/M/HのCSVイベント表を生成・検査する候補コマンドである。GitHub上での自動CIテスト、音声レンダリング、聴取予備調査はまだ完了していない。
 
+
+**Computational result / 計算実験の限定結果:** F01に含まれる既出時間型の繰り返しでは、接頭一致を利用する予測モデルがMedium/Highの時刻予測誤差を下げた。一方、学習から除外した未経験時間型では優位性が見られなかった。これは人工の予測アルゴリズムに関する計算結果であり、人間の音楽的認識・統合・意味形成を証明しない。
