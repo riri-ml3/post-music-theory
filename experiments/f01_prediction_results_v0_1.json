@@ -1,0 +1,305 @@
+{
+  "version": "F01_prediction_models_v0.1",
+  "status": "deterministic calculation; not human evidence",
+  "methods": "independent calculation from GitHub canonical pattern table; strict chronological prequential and withheld distinct-motif diagnostics",
+  "n_forecasts_per_condition": 168,
+  "models": [
+    "fixed_grid",
+    "running_interval_mean",
+    "ordinal_template",
+    "prefix_memory"
+  ],
+  "by_condition": {
+    "L": {
+      "n_unique_motifs": 3,
+      "stats": {
+        "fixed_grid": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.071429,
+            "mae_ms": 11.1607,
+            "rmse_slots": 0.267261,
+            "exact_rate": 0.928571
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.071429,
+            "mae_ms": 11.1607,
+            "rmse_slots": 0.267261,
+            "exact_rate": 0.928571
+          },
+          "unseen_motif": {
+            "n": 21,
+            "mae_slots": 0.095238,
+            "mae_ms": 14.881,
+            "rmse_slots": 0.308607,
+            "exact_rate": 0.904762
+          }
+        },
+        "running_interval_mean": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.107806,
+            "mae_ms": 16.8448,
+            "rmse_slots": 0.329381,
+            "exact_rate": 0.892857
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.107389,
+            "mae_ms": 16.7795,
+            "rmse_slots": 0.32808,
+            "exact_rate": 0.892857
+          },
+          "unseen_motif": {
+            "n": 21,
+            "mae_slots": 0.142857,
+            "mae_ms": 22.3214,
+            "rmse_slots": 0.377964,
+            "exact_rate": 0.857143
+          }
+        },
+        "ordinal_template": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.107491,
+            "mae_ms": 16.7955,
+            "rmse_slots": 0.247858,
+            "exact_rate": 0.744048
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.109887,
+            "mae_ms": 17.1698,
+            "rmse_slots": 0.2382,
+            "exact_rate": 0.714286
+          },
+          "unseen_motif": {
+            "n": 21,
+            "mae_slots": 0.174603,
+            "mae_ms": 27.2817,
+            "rmse_slots": 0.360041,
+            "exact_rate": 0.714286
+          }
+        },
+        "prefix_memory": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.103259,
+            "mae_ms": 16.1343,
+            "rmse_slots": 0.243833,
+            "exact_rate": 0.77381
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.103994,
+            "mae_ms": 16.2491,
+            "rmse_slots": 0.232523,
+            "exact_rate": 0.75
+          },
+          "unseen_motif": {
+            "n": 21,
+            "mae_slots": 0.198413,
+            "mae_ms": 31.002,
+            "rmse_slots": 0.406625,
+            "exact_rate": 0.714286
+          }
+        }
+      }
+    },
+    "M": {
+      "n_unique_motifs": 4,
+      "stats": {
+        "fixed_grid": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.285714,
+            "mae_ms": 44.6429,
+            "rmse_slots": 0.534522,
+            "exact_rate": 0.714286
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.285714,
+            "mae_ms": 44.6429,
+            "rmse_slots": 0.534522,
+            "exact_rate": 0.714286
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.285714,
+            "mae_ms": 44.6429,
+            "rmse_slots": 0.534522,
+            "exact_rate": 0.714286
+          }
+        },
+        "running_interval_mean": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.542905,
+            "mae_ms": 84.829,
+            "rmse_slots": 0.742361,
+            "exact_rate": 0.464286
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.537538,
+            "mae_ms": 83.9902,
+            "rmse_slots": 0.734421,
+            "exact_rate": 0.464286
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.535714,
+            "mae_ms": 83.7054,
+            "rmse_slots": 0.731925,
+            "exact_rate": 0.464286
+          }
+        },
+        "ordinal_template": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.396365,
+            "mae_ms": 61.9321,
+            "rmse_slots": 0.552412,
+            "exact_rate": 0.27381
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.367387,
+            "mae_ms": 57.4042,
+            "rmse_slots": 0.514726,
+            "exact_rate": 0.261905
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.47619,
+            "mae_ms": 74.4048,
+            "rmse_slots": 0.666667,
+            "exact_rate": 0.285714
+          }
+        },
+        "prefix_memory": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.242277,
+            "mae_ms": 37.8557,
+            "rmse_slots": 0.457775,
+            "exact_rate": 0.625
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.179041,
+            "mae_ms": 27.9751,
+            "rmse_slots": 0.36624,
+            "exact_rate": 0.678571
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.535714,
+            "mae_ms": 83.7054,
+            "rmse_slots": 0.783004,
+            "exact_rate": 0.285714
+          }
+        }
+      }
+    },
+    "H": {
+      "n_unique_motifs": 4,
+      "stats": {
+        "fixed_grid": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.535714,
+            "mae_ms": 83.7054,
+            "rmse_slots": 0.731925,
+            "exact_rate": 0.464286
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.535714,
+            "mae_ms": 83.7054,
+            "rmse_slots": 0.731925,
+            "exact_rate": 0.464286
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.535714,
+            "mae_ms": 83.7054,
+            "rmse_slots": 0.731925,
+            "exact_rate": 0.464286
+          }
+        },
+        "running_interval_mean": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.697628,
+            "mae_ms": 109.0043,
+            "rmse_slots": 0.844493,
+            "exact_rate": 0.142857
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.682183,
+            "mae_ms": 106.5911,
+            "rmse_slots": 0.826609,
+            "exact_rate": 0.142857
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.678571,
+            "mae_ms": 106.0268,
+            "rmse_slots": 0.823754,
+            "exact_rate": 0.321429
+          }
+        },
+        "ordinal_template": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.606978,
+            "mae_ms": 94.8404,
+            "rmse_slots": 0.720267,
+            "exact_rate": 0.125
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.572304,
+            "mae_ms": 89.4225,
+            "rmse_slots": 0.666779,
+            "exact_rate": 0.095238
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.738095,
+            "mae_ms": 115.3274,
+            "rmse_slots": 0.863731,
+            "exact_rate": 0.142857
+          }
+        },
+        "prefix_memory": {
+          "all_bars": {
+            "n": 168,
+            "mae_slots": 0.31503,
+            "mae_ms": 49.2234,
+            "rmse_slots": 0.548243,
+            "exact_rate": 0.630952
+          },
+          "last_12_bars": {
+            "n": 84,
+            "mae_slots": 0.222383,
+            "mae_ms": 34.7473,
+            "rmse_slots": 0.437489,
+            "exact_rate": 0.714286
+          },
+          "unseen_motif": {
+            "n": 28,
+            "mae_slots": 0.785714,
+            "mae_ms": 122.7679,
+            "rmse_slots": 0.872872,
+            "exact_rate": 0.071429
+          }
+        }
+      }
+    }
+  }
+}
