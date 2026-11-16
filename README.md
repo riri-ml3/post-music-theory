@@ -146,3 +146,15 @@ Definitions, notation, and document structure may continue to evolve as the fram
 
 
 **Computational result / 計算実験の限定結果:** F01に含まれる既出時間型の繰り返しでは、接頭一致を利用する予測モデルがMedium/Highの時刻予測誤差を下げた。一方、学習から除外した未経験時間型では優位性が見られなかった。これは人工の予測アルゴリズムに関する計算結果であり、人間の音楽的認識・統合・意味形成を証明しない。
+
+---
+
+## F01 Generalization Audit v0.2 / F01未知時間型の一般化監査（2026-11-16）
+
+**EN:** A deterministic experiment contrasts exact motif-memory with elementary structural timing rules on unseen F01 motifs. In strict leave-one-unique-motif-out tests, the fixed isochronous predictor outperformed the four alternatives on Low/Medium/High. Synthetic sustained-phase and single-impulse controls produce opposite model advantages. These are computer-model results only, not evidence of human perceptual integration.
+
+**JP:** 既出パターンの反復記憶と未知時間型への一般化を分離した計算実験である。Family 01の未知時間型では等間隔予測が今回の比較モデルより正確であった。一方、持続するずれと単発のずれでは、最適な予測の前提が逆転した。これはアルゴリズム上の検証結果であり、人間の音楽経験・三相統合・U構造を実証しない。原本・Coreの定義は変更しない。
+
+- [Study and falsification audit / 計算実験・反例検証](./experiments/f01_generalization_study_v0_2.md)
+- [Reproduction script / 再現用Python](./experiments/f01_generalization_v0_2.py)
+- [Numerical results / 結果JSON](./experiments/f01_generalization_summary_v0_2.json)
