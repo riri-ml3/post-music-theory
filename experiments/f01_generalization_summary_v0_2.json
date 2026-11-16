@@ -1,0 +1,115 @@
+{
+  "version": "F01-generalization-v0.2",
+  "date": "2026-11-16",
+  "evidence_status": "deterministic algorithmic test, NOT human listening or perceptual evidence",
+  "source_provenance": "F01 canonical event CSV export from earlier computational bundle; scripted experiment also imports original GitHub F01 generator by default",
+  "source_csv_sha256": {
+    "F01_events_L.csv": "15d99fab7b423501ebeb7da675ab4f85e466cfc30c2b6f50db9f521af439aeaf",
+    "F01_events_M.csv": "9570be6b3ed411689a64c27938f5df26ced12247790935df81ee1e5507333a5a",
+    "F01_events_H.csv": "807e7812ddf554eef1012e0e0ca73f231517c15a3737495980518d1bb0d21fa4"
+  },
+  "model_order": [
+    "fixed_grid",
+    "prefix_memory",
+    "ordinal_shrink",
+    "phase_carry",
+    "gap_bigram"
+  ],
+  "evaluation": {
+    "within_bar_prediction_only": true,
+    "grid_slots_per_bar": 16,
+    "events_per_bar": 8,
+    "slot_ms": 156.25,
+    "prior_strength": 4,
+    "holdout": "leave-one-distinct-motif-out, each tested motif weighted once",
+    "chronological": "predict using earlier completed unique motifs; evaluate bars 13-24",
+    "note": "Predictors know correct bar clock and event ordinal; not human model"
+  },
+  "results_mae_ms": {
+    "L": {
+      "unique_motifs": 3,
+      "unseen_n": 21,
+      "unseen": {
+        "fixed_grid": 14.881,
+        "prefix_memory": 33.4821,
+        "ordinal_shrink": 19.8413,
+        "phase_carry": 22.3214,
+        "gap_bigram": 31.7549
+      },
+      "chronological_last12_n": 84,
+      "chronological_last12": {
+        "fixed_grid": 11.1607,
+        "prefix_memory": 17.6711,
+        "ordinal_shrink": 14.3495,
+        "phase_carry": 16.7411,
+        "gap_bigram": 25.6696
+      }
+    },
+    "M": {
+      "unique_motifs": 4,
+      "unseen_n": 28,
+      "unseen": {
+        "fixed_grid": 44.6429,
+        "prefix_memory": 83.7054,
+        "ordinal_shrink": 57.398,
+        "phase_carry": 83.7054,
+        "gap_bigram": 91.6582
+      },
+      "chronological_last12_n": 84,
+      "chronological_last12": {
+        "fixed_grid": 44.6429,
+        "prefix_memory": 26.9717,
+        "ordinal_shrink": 50.2232,
+        "phase_carry": 83.7054,
+        "gap_bigram": 83.5785
+      }
+    },
+    "H": {
+      "unique_motifs": 4,
+      "unseen_n": 28,
+      "unseen": {
+        "fixed_grid": 83.7054,
+        "prefix_memory": 122.7679,
+        "ordinal_shrink": 97.2577,
+        "phase_carry": 106.0268,
+        "gap_bigram": 116.8251
+      },
+      "chronological_last12_n": 84,
+      "chronological_last12": {
+        "fixed_grid": 83.7054,
+        "prefix_memory": 33.4821,
+        "ordinal_shrink": 85.1004,
+        "phase_carry": 106.0268,
+        "gap_bigram": 106.6512
+      }
+    }
+  },
+  "synthetic_controls": {
+    "sustained_phase": {
+      "unique_motifs": 7,
+      "holdout_predictions": 49,
+      "unseen": {
+        "fixed_grid": 89.2857,
+        "prefix_memory": 56.8665,
+        "ordinal_shrink": 71.4286,
+        "phase_carry": 22.3214,
+        "gap_bigram": 35.6768
+      },
+      "analytic_fixed_errors": 28,
+      "analytic_phase_carry_errors": 7
+    },
+    "single_impulse": {
+      "unique_motifs": 7,
+      "holdout_predictions": 49,
+      "unseen": {
+        "fixed_grid": 22.3214,
+        "prefix_memory": 52.6148,
+        "ordinal_shrink": 35.7143,
+        "phase_carry": 41.4541,
+        "gap_bigram": 43.1149
+      },
+      "analytic_fixed_errors": 7,
+      "analytic_phase_carry_errors": 13
+    }
+  }
+}
