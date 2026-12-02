@@ -158,3 +158,7 @@ Definitions, notation, and document structure may continue to evolve as the fram
 - [Study and falsification audit / 計算実験・反例検証](./experiments/f01_generalization_study_v0_2.md)
 - [Reproduction script / 再現用Python](./experiments/f01_generalization_v0_2.py)
 - [Numerical results / 結果JSON](./experiments/f01_generalization_summary_v0_2.json)
+
+## Research integration roadmap / 研究統合ロードマップ
+
+- [Research Integration and Bridge Roadmap v0.1](bridges/research_integration_roadmap_v0_1.md) — bounded hypotheses on internal meter, environmental adaptation, affective exploration and reality/music correspondence; next computational steps and decision gates. Core and F01 remain unchanged. / 内部拍節・環境適応・情動探索・現実経験との構造対応を分離して保持し、次の計算実験と判定条件を定める。未検証仮説を含む研究計画であり、実証結果ではない。
