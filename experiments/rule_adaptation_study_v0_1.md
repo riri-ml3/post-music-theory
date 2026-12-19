@@ -22,3 +22,7 @@ All 100 switch runs alarm at first B motif end. No alarms in 2400 transfer motif
 
 ## Interpretation and next gate
 反復記憶・同一規則への転移・候補規則間の適応は、本人工課題において分離された。適応モデルは既知候補の切替器であり、未知規則の発見器ではない。例外と持続変化の初期識別は不可能であり、警報の解除と持続的な規則確定を区別する必要がある。次は弱い規則差、確率的例外、候補外規則、持続確認の遅延と誤警報のトレードオフ、連続更新モデルおよび制約を知るベースラインを比較する。人間の意識・心理・U構造・現実成立の実証とは扱わない。Core and F01 unchanged.
+
+## 2026-12-19 audit note / 監査追記
+
+[Original script](rule_adaptation_v0_1.py) and [digest check](audit_phase1.py) are now available. In the JSON, detected counts switch detections only. For isolated outliers inspect trace[].alarms[12] and [13]. 単発条件の detected = 0 は警報なしを意味しない。第13モチーフの警報と第14モチーフの解除は全100試行で確認した。[Audit](phase1_audit_v0_1.md)
