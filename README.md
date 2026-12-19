@@ -165,6 +165,7 @@ Definitions, notation, and document structure may continue to evolve as the fram
 
 ## Rule adaptation / 規則への適応
 
+- [Phase 1 audit / 総合監査と音楽本論への接続](experiments/phase1_audit_v0_1.md) · [Reproduction checks / 再現検査](experiments/audit_phase1.py)
 - [Phase 1-A — Synthetic baseline / 反復・転移・切替の計算実験](experiments/rule_adaptation_study_v0_1.md)
 - [Phase 1-B — Persistence and rule identification / 例外の持続と規則の識別](experiments/rule_adaptation_study_v0_2.md) · [Python](experiments/rule_adaptation_v0_2.py) · [CSV](experiments/rule_adaptation_v0_2.csv)
 - [Phase 1-C — Adaptive weighting of timing relations / どの音の関係を予測に使うか](experiments/rule_adaptation_study_v0_3.md) · [Plan](experiments/rule_adaptation_protocol_v0_3.md) · [Python](experiments/rule_adaptation_v0_3.py) · [CSV](experiments/rule_adaptation_v0_3.csv)
