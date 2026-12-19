@@ -162,3 +162,16 @@ Definitions, notation, and document structure may continue to evolve as the fram
 ## Research integration roadmap / 研究統合ロードマップ
 
 - [Research Integration and Bridge Roadmap v0.1](bridges/research_integration_roadmap_v0_1.md) — bounded hypotheses on internal meter, environmental adaptation, affective exploration and reality/music correspondence; next computational steps and decision gates. Core and F01 remain unchanged. / 内部拍節・環境適応・情動探索・現実経験との構造対応を分離して保持し、次の計算実験と判定条件を定める。未検証仮説を含む研究計画であり、実証結果ではない。
+
+## Rule adaptation / 規則への適応
+
+- [Phase 1 audit / 総合監査と音楽本論への接続](experiments/phase1_audit_v0_1.md) · [Reproduction checks / 再現検査](experiments/audit_phase1.py)
+- [Phase 1-A — Synthetic baseline / 反復・転移・切替の計算実験](experiments/rule_adaptation_study_v0_1.md)
+- [Phase 1-B — Persistence and rule identification / 例外の持続と規則の識別](experiments/rule_adaptation_study_v0_2.md) · [Python](experiments/rule_adaptation_v0_2.py) · [CSV](experiments/rule_adaptation_v0_2.csv)
+- [Phase 1-C — Adaptive weighting of timing relations / どの音の関係を予測に使うか](experiments/rule_adaptation_study_v0_3.md) · [Plan](experiments/rule_adaptation_protocol_v0_3.md) · [Python](experiments/rule_adaptation_v0_3.py) · [CSV](experiments/rule_adaptation_v0_3.csv)
+- [Phase 1-D — Rhythmic recurrence and carryover / リズムの再登場と過去の経験](experiments/rule_adaptation_study_v0_4.md) · [Plan](experiments/rule_adaptation_protocol_v0_4.md) · [Python](experiments/rule_adaptation_v0_4.py) · [CSV](experiments/rule_adaptation_v0_4.csv)
+- [Phase 1-E — Storage and use / リズムの保存と読み出し](experiments/rule_adaptation_study_v0_5.md) · [Plan](experiments/rule_adaptation_protocol_v0_5.md) · [Timing control](experiments/rule_adaptation_timing_v0_5.csv)
+- [Present experience and past information / 現在の経験と過去の情報](bridges/present_and_sleep_v0_1.md) — sleep hypothesis / 睡眠との接続仮説
+- [Observer-relative problems and reconfiguration / 観測者にとっての問題の成立と構造の再構成](bridges/observer_reconfiguration_v0_1.md) — conceptual hypothesis / 接続仮説
+
+These synthetic studies test prediction models. Human listening remains untested. / 人工系列による予測モデルの検査である。人間の聴取については未検証である。
